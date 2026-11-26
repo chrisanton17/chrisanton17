@@ -14,8 +14,7 @@
 
 ### 🔬 What I'm working on
 - **Thesis:** QLoRA fine-tuning of **Gemma 3 1B** to generate TL;DR summaries of scientific papers (SciTLDR), comparing three prompt formats: AIC, EAP+AIC and Chat-Format.
-- **Evaluating coding agents** on **SWE-bench**, looking beyond the resolve rate at *why* agents fail.
-- Learning more about LLM evaluation, coding agents and LLM security.
+- Learning more about LLM evaluation and LLM security.
 
 ### 📌 Featured projects
 | Project | What it is | Stack |
