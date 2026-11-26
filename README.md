@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://chrisanton17.github.io">🌐 Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">💼 LinkedIn</a> ·
-  <a href="mailto:YOUR-EMAIL@example.com">✉️ Email</a>
+  <a href="https://www.linkedin.com/in/christina-antoniou-864573386">💼 LinkedIn</a> ·
+  <a href="mailto:chrisanton1705@gmail.com">✉️ Email</a>
 </p>
 
 ---
